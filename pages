@@ -1,0 +1,8 @@
+/pages
+  index.js
+  admin.js
+  dashboard.js
+  [id].js
+package.json
+supabaseClient.js
+tailwind.config.js
